@@ -6,6 +6,7 @@ The cached artifacts show Claude Desktop loading Sift's `s-122.js` through `asse
 
 Start with [MASTER-REPORT.md](MASTER-REPORT.md) for the consolidated values, code, hashes, and conclusions.
 Read [CODE-REPORT.md](CODE-REPORT.md) for the code-level RE pass: Go module topology of the native helpers, PE structure, ASAR integrity contradiction, 1,738 API routes, 1,061 flags, and Bun AOT telemetry strings.
+Read [BLOODCRAFT-AUDIT.md](BLOODCRAFT-AUDIT.md) for the BloodCraft Anything v5.0 CPU/SIGILL blocker and the source-faithful equivalent audit of its YARA-lite and CWE sink rules.
 Read [DISCLOSURE.md](DISCLOSURE.md) for the full evidence chain, code excerpts from `s-122.js`, the field map, and reproduction steps.
 Read [DEEP-FINDINGS.md](DEEP-FINDINGS.md) for the second pass: the `_setUserId` / `_setSessionId` wiring, the `CoworkVMService` LocalSystem service, the in-VM MITM proxy, the persistent `anthropic-device-id`, and the 13,986-token client telemetry dictionary.
 
