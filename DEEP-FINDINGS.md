@@ -31,7 +31,7 @@ e.loadScript(`https://${e.facts.sift.cdnHost}${h}`,m).then(()=>{
 
 `observed`: the cached 77-field beacon on `/login` has no `ui`. On a signed-in page `ui` carries the Claude account ID, which matches the independent 78-field cache audit of 10 Dec 2026.
 
-`unknown`: the exact server response that populates `e.facts.sift.beaconKey` and `e.facts.sift.cdnHost`. Neither name appears in any local cache or in `app.asar`, so the values are supplied by remote configuration at runtime. `https://claude.ai/api/bootstrap` is a candidate endpoint observed in the Sentry breadcrumbs, but the mapping is not proven from local bytes.
+`resolved`: `ion-dist.asar/assets/v1/shared-0-Daxxal_x.js` (current 20.3155.2 package, char ~22039) hard-codes `siftBeaconKey:"99dfa2e716"` and `siftCdnHost:"s-cdn.anthropic.com"` in the same config object as `segmentApiHost:"a-api.anthropic.com"`, `gtagMeasurementId:"AW-16632748715"`, `gtagMccMeasurementId:"AW-11477462985"`, and `floodlightId:"DC-15684265"`. The Sift integration is shipped in the current build, not only fetched remotely. See [MASTER-REPORT.md](MASTER-REPORT.md) section 2.
 
 The managed toggles `disableEssentialTelemetry` and `disableNonessentialTelemetry` in the Electron main process do not appear in the web assets that load `s-122.js`. `inferred`: those toggles govern Electron crash/analytics transport and do not gate the web-renderer Sift beacon.
 

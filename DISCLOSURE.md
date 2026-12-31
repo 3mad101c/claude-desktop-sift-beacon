@@ -188,7 +188,7 @@ The earlier static audit of the same package documented additional telemetry end
 
 ## Scope and limits
 
-- The captured beacon proves Sift fingerprinting in Claude Desktop 19.9903.1 on 13 Dec 2026. For 20.3155.2 (the MSIX package installed on 29 Dec 2026), the local cache contains no Sift beacon. The renderer fetches web assets dynamically from `assets-proxy.anthropic.com`, so whether the current build still loads Sift is `unknown` from the local cache alone.
+- The captured beacon proves Sift fingerprinting in Claude Desktop 19.9903.1 on 13 Dec 2026. For 20.3155.2 (the MSIX package installed on 29 Dec 2026), the local cache contains no Sift beacon, but `ion-dist.asar` in that same package hard-codes `siftBeaconKey:"99dfa2e716"` and `siftCdnHost:"s-cdn.anthropic.com"` in `assets/v1/shared-0-Daxxal_x.js`. `observed`: the current build ships the Sift configuration. Runtime firing of the beacon in 20.3155.2 was not captured locally.
 - On this machine the beacon had 77 fields because it fired on `/login` without a Claude account ID. The 78-field variant with `ui` is reported by @afathykhalid from a signed-in session; the code path that emits `ui` is `K` mapping `e.userId_`, supplied by `userIdSignal`.
 - No claim is made about what Anthropic or Sift does with the collected values after receipt. That would require their server-side records.
 - Removing the script or blocking the domain is a client-side mitigation, not a disclosure of server-side retention.
