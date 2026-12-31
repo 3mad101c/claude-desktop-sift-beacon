@@ -1,0 +1,9 @@
+# Never commit raw cache files, cookies, credentials, settings, or vendor bundles
+*.exe
+*.asar
+*.db
+*.sqlite
+*.json
+s-122.js
+raw/
+*.bak-*

@@ -1,0 +1,10 @@
+# Captured Sift image beacon, sanitized
+# Source: Roaming/Claude/Cache/Cache_Data/2eec6ef89c029356_0 @0x18
+# HTTP 200 date: Sun, 13 Dec 2026 02:05:22 GMT; content-type: image/gif
+# Server: istio-envoy; via: 1.1 google; TLS: Sift Science, Inc. / b-0.hexagon-cdn.com
+# Personal values (session, UUID, account ID, fingerprint hashes, timezone) replaced with <redacted>.
+# 77 parameters observed; ui (Claude account ID) emitted only on signed-in pages.
+
+https://s-cdn.anthropic.com/images/472893.gif?bk=99dfa2e716&r=<redacted>&v=122&cs=UTF-8&h=claude.ai&l=en-US&S=<redacted>&uu=<redacted>&t=Sign in or create an account | Claude.ai&u=https://claude.ai/login&ua=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Claude/19.9903.1 Chrome/156.0.8078.129 Electron/45.7.0 Safari/537.36 MSIX&nm=2&mh=<redacted>&np=5&ph=<redacted>&sh=768&sw=1366&cd=24&p=Win32&to=-120&d=60&ce=true&tp=0&ol=true&pr=Gecko&ps=20030107&vd=Google Inc.&hc=4&je=false&ss=true&ls=true&in=true&db=false&tl=false&tr=false&ts=false&tb=false&ab=false&cf=<redacted>&sri=1&pf=312&inc=false&bn=Chrome&ow=616&oh=608&wd=false&npe=granted&fph=<redacted>&fsh=1366&fsw=768&fcd=24&fp=Win32&ftp=0&fhc=4&fss=true&fls=true&fin=true&fvch=<redacted>&fad=<redacted>&fdm=8&fvf=chrome&fcg=srgb&ffc=false&fm=0&fc=0&frm=true&fhdr=false&fmf=<redacted>&fa=255&fte=false&fts=false&fce=true&fpdf=true&fl=<redacted>&ft=<redacted>&pfe=29&z=z
+
+Parameter count observed: 77
