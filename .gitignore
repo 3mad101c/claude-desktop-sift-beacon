@@ -4,6 +4,7 @@
 *.db
 *.sqlite
 *.json
+!evidence/deep/bloodcraft-equivalent-audit.json
 s-122.js
 raw/
 *.bak-*

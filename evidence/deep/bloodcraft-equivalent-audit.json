@@ -1,0 +1,452 @@
+{
+  "method": "source-faithful port of BloodCraft Anything v5.0 full_audit/yara_rules/xref_surface",
+  "cap_bytes_per_file": 16777216,
+  "results": [
+    {
+      "path": "C:\\Program Files\\WindowsApps\\Claude_20.3155.2.0_x64__pzs8sxrjxfjjc\\app\\claude.exe",
+      "size_bytes": 251089232,
+      "scanned_bytes": 16777216,
+      "entropy": 6.482,
+      "heatmap": {
+        "windows": 32,
+        "high_entropy_windows": 0,
+        "sparkline": "********************************"
+      },
+      "yara_lite_rules_evaluated": 18,
+      "yara_hits": [],
+      "attack_risk_score": 0,
+      "attack_risk_level": "LOW",
+      "cwe_sinks": [],
+      "pe": {
+        "machine": "0x8664",
+        "pe32plus": true,
+        "aslr": true,
+        "dep_nx": true,
+        "high_entropy_va": true,
+        "cfg_guard": true,
+        "rwx_sections": 0
+      }
+    },
+    {
+      "path": "C:\\Program Files\\WindowsApps\\Claude_20.3155.2.0_x64__pzs8sxrjxfjjc\\app\\resources\\cowork-svc.exe",
+      "size_bytes": 12639056,
+      "scanned_bytes": 12639056,
+      "entropy": 6.2477,
+      "heatmap": {
+        "windows": 32,
+        "high_entropy_windows": 0,
+        "sparkline": "********+**++*+-=+--+=+++++===*+"
+      },
+      "yara_lite_rules_evaluated": 18,
+      "yara_hits": [
+        {
+          "rule": "NET_TOR_ONION",
+          "cat": "network",
+          "sev": "high",
+          "offset": "0x68e227"
+        },
+        {
+          "rule": "CRYPTO_AES_SBOX",
+          "cat": "crypto",
+          "sev": "info",
+          "offset": "0xb8e840"
+        },
+        {
+          "rule": "CRYPTO_SHA256_H0",
+          "cat": "crypto",
+          "sev": "info",
+          "offset": "0x4d7361"
+        }
+      ],
+      "attack_risk_score": 55,
+      "attack_risk_level": "HIGH",
+      "cwe_sinks": [
+        {
+          "symbol": "gets",
+          "cwe": "CWE-120",
+          "cat": "buffer_overflow",
+          "sev": "critical",
+          "offset": "0x546edb",
+          "weight": 25
+        },
+        {
+          "symbol": "sprintf",
+          "cwe": "CWE-134",
+          "cat": "format_or_overflow",
+          "sev": "high",
+          "offset": "0x53d893",
+          "weight": 12
+        },
+        {
+          "symbol": "system",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0x53a7aa",
+          "weight": 14
+        },
+        {
+          "symbol": "chmod",
+          "cwe": "CWE-732",
+          "cat": "permission_change",
+          "sev": "low",
+          "offset": "0x539889",
+          "weight": 4
+        }
+      ],
+      "pe": {
+        "machine": "0x8664",
+        "pe32plus": true,
+        "aslr": true,
+        "dep_nx": true,
+        "high_entropy_va": true,
+        "cfg_guard": false,
+        "rwx_sections": 0
+      }
+    },
+    {
+      "path": "C:\\Program Files\\WindowsApps\\Claude_20.3155.2.0_x64__pzs8sxrjxfjjc\\app\\resources\\chrome-native-host.exe",
+      "size_bytes": 1333584,
+      "scanned_bytes": 1333584,
+      "entropy": 6.358,
+      "heatmap": {
+        "windows": 32,
+        "high_entropy_windows": 0,
+        "sparkline": "++*+******************+*++==+++#"
+      },
+      "yara_lite_rules_evaluated": 18,
+      "yara_hits": [
+        {
+          "rule": "ANTI_IS_DEBUGGER",
+          "cat": "anti_analysis",
+          "sev": "medium",
+          "offset": "0x132220"
+        }
+      ],
+      "attack_risk_score": 14,
+      "attack_risk_level": "LOW",
+      "cwe_sinks": [
+        {
+          "symbol": "system",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0xe5598",
+          "weight": 14
+        }
+      ],
+      "pe": {
+        "machine": "0x8664",
+        "pe32plus": true,
+        "aslr": true,
+        "dep_nx": true,
+        "high_entropy_va": true,
+        "cfg_guard": false,
+        "rwx_sections": 0
+      }
+    },
+    {
+      "path": "C:\\Program Files\\WindowsApps\\Claude_20.3155.2.0_x64__pzs8sxrjxfjjc\\app\\resources\\claude-ssh-proxy.exe",
+      "size_bytes": 1977168,
+      "scanned_bytes": 1977168,
+      "entropy": 6.0823,
+      "heatmap": {
+        "windows": 32,
+        "high_entropy_windows": 0,
+        "sparkline": "*************=--+--+=*++++====.*"
+      },
+      "yara_lite_rules_evaluated": 18,
+      "yara_hits": [],
+      "attack_risk_score": 43,
+      "attack_risk_level": "MEDIUM",
+      "cwe_sinks": [
+        {
+          "symbol": "gets",
+          "cwe": "CWE-120",
+          "cat": "buffer_overflow",
+          "sev": "critical",
+          "offset": "0xf2020",
+          "weight": 25
+        },
+        {
+          "symbol": "system",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0xf487a",
+          "weight": 14
+        },
+        {
+          "symbol": "chmod",
+          "cwe": "CWE-732",
+          "cat": "permission_change",
+          "sev": "low",
+          "offset": "0xc377b",
+          "weight": 4
+        }
+      ],
+      "pe": {
+        "machine": "0x8664",
+        "pe32plus": true,
+        "aslr": true,
+        "dep_nx": true,
+        "high_entropy_va": true,
+        "cfg_guard": false,
+        "rwx_sections": 0
+      }
+    },
+    {
+      "path": "C:\\Program Files\\WindowsApps\\Claude_20.3155.2.0_x64__pzs8sxrjxfjjc\\app\\resources\\app.asar",
+      "size_bytes": 155520904,
+      "scanned_bytes": 16777216,
+      "entropy": 5.7737,
+      "heatmap": {
+        "windows": 32,
+        "high_entropy_windows": 0,
+        "sparkline": "+++*+*++++++==++++++++++++++++++"
+      },
+      "yara_lite_rules_evaluated": 18,
+      "yara_hits": [
+        {
+          "rule": "SECRET_AWS_KEY",
+          "cat": "secret",
+          "sev": "critical",
+          "offset": "0x1063fb"
+        },
+        {
+          "rule": "SECRET_GH_PAT",
+          "cat": "secret",
+          "sev": "critical",
+          "offset": "0x10e109"
+        },
+        {
+          "rule": "SECRET_SLACK_BOT",
+          "cat": "secret",
+          "sev": "high",
+          "offset": "0x10e720"
+        },
+        {
+          "rule": "NET_TOR_ONION",
+          "cat": "network",
+          "sev": "high",
+          "offset": "0x2b3f7e"
+        },
+        {
+          "rule": "ANTI_LD_PRELOAD",
+          "cat": "anti_analysis",
+          "sev": "medium",
+          "offset": "0x11675c"
+        },
+        {
+          "rule": "EXEC_BIN_SH",
+          "cat": "execution",
+          "sev": "info",
+          "offset": "0xce47e"
+        }
+      ],
+      "attack_risk_score": 72,
+      "attack_risk_level": "CRITICAL",
+      "cwe_sinks": [
+        {
+          "symbol": "gets",
+          "cwe": "CWE-120",
+          "cat": "buffer_overflow",
+          "sev": "critical",
+          "offset": "0xba91b",
+          "weight": 25
+        },
+        {
+          "symbol": "system",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0x70cb5",
+          "weight": 14
+        },
+        {
+          "symbol": "child_process",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0xa8b9a",
+          "weight": 14
+        },
+        {
+          "symbol": "innerHTML",
+          "cwe": "CWE-79",
+          "cat": "dom_xss",
+          "sev": "medium",
+          "offset": "0xb1482",
+          "weight": 10
+        },
+        {
+          "symbol": "SELECT * FROM",
+          "cwe": "CWE-89",
+          "cat": "sql_surface",
+          "sev": "low",
+          "offset": "0x2f4685",
+          "weight": 5
+        },
+        {
+          "symbol": "chmod",
+          "cwe": "CWE-732",
+          "cat": "permission_change",
+          "sev": "low",
+          "offset": "0xa91db",
+          "weight": 4
+        }
+      ],
+      "pe": null
+    },
+    {
+      "path": "C:\\Program Files\\WindowsApps\\Claude_20.3155.2.0_x64__pzs8sxrjxfjjc\\app\\resources\\ion-dist.asar",
+      "size_bytes": 186141369,
+      "scanned_bytes": 16777216,
+      "entropy": 6.2107,
+      "heatmap": {
+        "windows": 32,
+        "high_entropy_windows": 0,
+        "sparkline": "+++**+++*++++++++++++++++**+++++"
+      },
+      "yara_lite_rules_evaluated": 18,
+      "yara_hits": [],
+      "attack_risk_score": 100,
+      "attack_risk_level": "CRITICAL",
+      "cwe_sinks": [
+        {
+          "symbol": "gets",
+          "cwe": "CWE-120",
+          "cat": "buffer_overflow",
+          "sev": "critical",
+          "offset": "0x1e6e4f",
+          "weight": 25
+        },
+        {
+          "symbol": "sprintf",
+          "cwe": "CWE-134",
+          "cat": "format_or_overflow",
+          "sev": "high",
+          "offset": "0x1d694f",
+          "weight": 12
+        },
+        {
+          "symbol": "system",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0x1ec7ca",
+          "weight": 14
+        },
+        {
+          "symbol": "popen",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0x20fc01",
+          "weight": 14
+        },
+        {
+          "symbol": "eval(",
+          "cwe": "CWE-94",
+          "cat": "code_injection",
+          "sev": "high",
+          "offset": "0xb2fd90",
+          "weight": 15
+        },
+        {
+          "symbol": "dangerouslySetInnerHTML",
+          "cwe": "CWE-79",
+          "cat": "dom_xss",
+          "sev": "high",
+          "offset": "0xaf0347",
+          "weight": 14
+        },
+        {
+          "symbol": "innerHTML",
+          "cwe": "CWE-79",
+          "cat": "dom_xss",
+          "sev": "medium",
+          "offset": "0x5a18fc",
+          "weight": 10
+        },
+        {
+          "symbol": "chmod",
+          "cwe": "CWE-732",
+          "cat": "permission_change",
+          "sev": "low",
+          "offset": "0x20c931",
+          "weight": 4
+        }
+      ],
+      "pe": null
+    },
+    {
+      "path": "C:\\Users\\amr01\\AppData\\Local\\Temp\\opencode\\claude-desktop-audit\\evidence\\s-122.js",
+      "size_bytes": 58420,
+      "scanned_bytes": 58420,
+      "entropy": 5.4238,
+      "heatmap": {
+        "windows": 32,
+        "high_entropy_windows": 0,
+        "sparkline": "+++==+++++++++++++++++++++++++++"
+      },
+      "yara_lite_rules_evaluated": 18,
+      "yara_hits": [],
+      "attack_risk_score": 24,
+      "attack_risk_level": "MEDIUM",
+      "cwe_sinks": [
+        {
+          "symbol": "system",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0x67e9",
+          "weight": 14
+        },
+        {
+          "symbol": "innerHTML",
+          "cwe": "CWE-79",
+          "cat": "dom_xss",
+          "sev": "medium",
+          "offset": "0xb7ab",
+          "weight": 10
+        }
+      ],
+      "pe": null
+    },
+    {
+      "path": "C:\\Users\\amr01\\.local\\bin\\claude.exe",
+      "size_bytes": 328540832,
+      "scanned_bytes": 16777216,
+      "entropy": 6.3844,
+      "heatmap": {
+        "windows": 32,
+        "high_entropy_windows": 0,
+        "sparkline": "********************************"
+      },
+      "yara_lite_rules_evaluated": 18,
+      "yara_hits": [],
+      "attack_risk_score": 14,
+      "attack_risk_level": "LOW",
+      "cwe_sinks": [
+        {
+          "symbol": "system",
+          "cwe": "CWE-78",
+          "cat": "command_injection",
+          "sev": "high",
+          "offset": "0x3b3f73",
+          "weight": 14
+        }
+      ],
+      "pe": {
+        "machine": "0x8664",
+        "pe32plus": true,
+        "aslr": true,
+        "dep_nx": true,
+        "high_entropy_va": true,
+        "cfg_guard": false,
+        "rwx_sections": 0
+      }
+    }
+  ]
+}
