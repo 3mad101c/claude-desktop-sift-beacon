@@ -5,6 +5,7 @@ Static reverse-engineering writeup of a third-party browser fingerprinting beaco
 The cached artifacts show Claude Desktop loading Sift's `s-122.js` through `assets-proxy.anthropic.com`, then sending a 1x1 GIF GET to `s-cdn.anthropic.com` with 77 browser and device fingerprint fields. The request uses `new Image(1,1)` and does not appear under the Fetch/XHR filter in DevTools. On signed-in pages, an additional `ui` field carries the Claude account ID, for 78 fields total.
 
 Read [DISCLOSURE.md](DISCLOSURE.md) for the full evidence chain, code excerpts from `s-122.js`, the field map, and reproduction steps.
+Read [DEEP-FINDINGS.md](DEEP-FINDINGS.md) for the second pass: the `_setUserId` / `_setSessionId` wiring, the `CoworkVMService` LocalSystem service, the in-VM MITM proxy, the persistent `anthropic-device-id`, and the 13,986-token client telemetry dictionary.
 
 All device-specific values (session IDs, UUIDs, fingerprint hashes, timezone, account IDs) are redacted in this repository. Raw cache files stay on the analyst machine.
 
